@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. The Foundation project continues as [Yeti](https://github.com/foundation/yeti), [Inky](https://github.com/foundation/inky) and [Proton](https://github.com/foundation/proton).
+
 <p align="center">
   <a href="https://get.foundation/sites/docs/motion-ui.html">
     <img src="https://user-images.githubusercontent.com/9939075/40385796-108879b6-5e08-11e8-8a12-3bbe7d0bc631.png" alt="Motion UI" width="448px" style="max-width:100%;"/>
